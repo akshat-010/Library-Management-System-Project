@@ -1,0 +1,17 @@
+C:\Users\yadav\source\repos\Library Management\Library Management\bin\Debug\Library Management.exe.config
+C:\Users\yadav\source\repos\Library Management\Library Management\bin\Debug\Library Management.exe
+C:\Users\yadav\source\repos\Library Management\Library Management\bin\Debug\Library Management.pdb
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library Management.csproj.AssemblyReference.cache
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library_Management.Dashboard.resources
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library_Management.Properties.Resources.resources
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library Management.csproj.GenerateResource.cache
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library Management.csproj.CoreCompileInputs.cache
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library Management.exe
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library Management.pdb
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library_Management.Admin.resources
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library_Management.Login.resources
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library_Management.AdminPage.resources
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library_Management.Books.resources
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library_Management.Issue.resources
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library_Management.Return.resources
+C:\Users\yadav\source\repos\Library Management\Library Management\obj\Debug\Library_Management.Students.resources
